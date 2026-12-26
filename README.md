@@ -1,8 +1,21 @@
+![Hospital Finder — GEOSPATIAL DIRECTORY](docs/portfolio/cover.svg)
+
 # Hospital Finder | Map Search
 
-**JavaScript · Leaflet · OpenStreetMap**
+`JavaScript` &nbsp; `Leaflet` &nbsp; `OpenStreetMap`
 
 A browser-based hospital directory search for an Indian city and locality, using geocoding and geographic data queries.
+
+[Explore the source](#explore-the-source) · [Run locally](#run-locally) · [Project notes](#project-notes) · [Portfolio](https://github.com/regvedpande)
+
+---
+
+## At a glance
+
+| Web application | What to explore |
+| :--- | :--- |
+| **Locality search** | Interactive map |
+| **OpenStreetMap data** | See the implementation and project-specific notes below. |
 
 ## Explore the source
 
@@ -26,4 +39,6 @@ Open http://localhost:8000/hospitalstructure.html. Public map data can be incomp
 
 See [LICENSE](LICENSE).
 
-[Back to engineering portfolio](https://github.com/regvedpande)
+---
+
+<sub>Regved Pande · [Engineering portfolio](https://github.com/regvedpande)</sub>
