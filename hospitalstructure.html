@@ -1,54 +1,32 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hospital Finder</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore mapped hospitals around an Indian city and locality.">
+  <title>Hospital Finder | Map directory</title>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css">
-  <link rel="stylesheet" href="/src/css/hospitalstyle.css"> 
-  <style>
-    /* This part is for the Loader */
-    .loader {
-      position: fixed;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      margin: 0 auto;
-      border: 7px solid #007bff;
-      width: 50px;
-      height: 50px;
-      border-radius: 50%;
-      border-right-color: transparent;
-      animation: anim 1.5s linear infinite;
-    }
-
-    @keyframes anim {
-      0% {
-        transform: rotate(0deg);
-      }
-      100% {
-        transform: rotate(360deg);
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="src/css/hospitalstyle.css">
 </head>
 <body>
-
-  <div class="search-box">
-    <input type="text" id="city" class="input-field" placeholder="Enter city (e.g., Mumbai)">
-    <input type="text" id="area" class="input-field" placeholder="Enter area (e.g., Bandra)">
-    <button onclick="findHospitals()" class="search-btn">Search</button>
-  </div>
-
-  <div id="map-container"></div>
-
-  <div class="loading">
-    <div class="loader"></div>
-  </div>
-
-  <div id="hospitals-list" class="result-list" style="display: none;"></div>
-
+  <header><div class="brand"><span class="mark" aria-hidden="true">+</span><div><strong>Hospital Finder</strong><small>India · Map directory</small></div></div><span class="source">OpenStreetMap data</span></header>
+  <main>
+    <aside class="search-box">
+      <h1>Find hospitals</h1>
+      <p>Search a city and locality to explore mapped hospitals nearby.</p>
+      <form id="search-form">
+        <label for="city">City</label><input id="city" class="input-field" placeholder="e.g. Bengaluru" required maxlength="100">
+        <label for="area">Locality (optional)</label><input id="area" class="input-field" placeholder="e.g. Indiranagar" maxlength="100">
+        <button class="search-btn" type="submit">Search hospitals</button>
+      </form>
+      <p id="status" role="status" class="status">Enter a location to begin.</p>
+      <h2>Search results</h2>
+      <ul id="hospitals-list" class="result-list"></ul>
+      <p class="disclaimer">Map records may be incomplete or outdated. Verify availability directly with the hospital. Not for emergency dispatch.</p>
+    </aside>
+    <section id="map-container" aria-label="Map of hospital search results"></section>
+  </main>
   <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
-  <script src="/src/js/hospitalscript.js"></script> 
+  <script src="src/js/hospitalscript.js"></script>
 </body>
 </html>
