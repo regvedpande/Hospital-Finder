@@ -1,41 +1,29 @@
-# Hospital Finder
+# Hospital Finder | Map Search
 
-This project is a Hospital Finder web application that allows users to search for hospitals in a specific city and area within India. It utilizes Leaflet.js for mapping and OpenStreetMap for location data. The application displays a map where users can input a city and area, upon which it retrieves hospital information from OpenStreetMap's Overpass API.
+**JavaScript · Leaflet · OpenStreetMap**
 
-## Features
+A browser-based hospital directory search for an Indian city and locality, using geocoding and geographic data queries.
 
-- **Search Functionality:** Users can input a city and area to search for hospitals.
-- **Interactive Map:** Utilizes Leaflet.js to display an interactive map.
-- **Real-time Loading:** Provides feedback to the user with a loader animation while fetching data.
-- **Hospital Listing:** Displays a list of hospitals found within the specified area.
+## Explore the source
 
-## Technologies Used
+- [`hospitalstructure.html`](hospitalstructure.html)
+- [`src/js/hospitalscript.js`](src/js/hospitalscript.js)
+- [`src/css/hospitalstyle.css`](src/css/hospitalstyle.css)
 
-- **HTML:** Structure of the web page.
-- **CSS:** Styling of the user interface.
-- **JavaScript:** Logic and interactivity of the application.
-- **Leaflet.js:** Interactive maps library.
-- **OpenStreetMap:** Provides location data.
-- **Overpass API:** Retrieves hospital data based on geographical coordinates.
+## Run locally
 
-## Usage
+```bash
+git clone https://github.com/regvedpande/Hospital-Finder.git
+cd Hospital-Finder
+python -m http.server 8000
+```
 
-To use the application:
-1. Open `hospitalstructure.html` in your web browser.
-2. Enter the desired city and area in the input fields.
-3. Click on the "Search" button.
-4. Hospitals within the specified area will be displayed on the map and listed below it.
+## Project notes
 
-## Installation
-
-No installation is required to use this application. Simply clone the repository or download the files and open `index.html` in a web browser.
-
-## Credits
-
-- **Leaflet.js:** [https://leafletjs.com/](https://leafletjs.com/)
-- **OpenStreetMap:** [https://www.openstreetmap.org/](https://www.openstreetmap.org/)
-- **Overpass API:** [https://wiki.openstreetmap.org/wiki/Overpass_API](https://wiki.openstreetmap.org/wiki/Overpass_API)
+Open http://localhost:8000/hospitalstructure.html. Public map data can be incomplete or outdated; this is not an emergency or medical referral system.
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+See [LICENSE](LICENSE).
+
+[Back to engineering portfolio](https://github.com/regvedpande)
