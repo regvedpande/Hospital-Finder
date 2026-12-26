@@ -2,6 +2,8 @@
 
 # Hospital Finder | Map Search
 
+[![JavaScript syntax](https://github.com/regvedpande/Hospital-Finder/actions/workflows/ci-checks.yml/badge.svg)](https://github.com/regvedpande/Hospital-Finder/actions/workflows/ci-checks.yml)
+
 `JavaScript` &nbsp; `Leaflet` &nbsp; `OpenStreetMap`
 
 A browser-based hospital directory search for an Indian city and locality, using geocoding and geographic data queries.
